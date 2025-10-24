@@ -12,11 +12,9 @@ A Bash script to analyze key Linux server metrics including CPU, memory, disk us
 
 ##  Quick Start
 ```bash
-# 1. Download the script
-wget https://raw.githubusercontent.com/sulabnepal10/server-performance-stats/main/server-stats.sh
 
-# 2. Make executable
+# 1. Make executable
 chmod +x server-stats.sh
 
-# 3. Run it
+# 2. Run it
 ./server-stats.sh
